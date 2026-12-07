@@ -19,6 +19,20 @@ const daftarSertifikat = [
         tahun: "2026",
         gambar: "img/sertifikat-2.png",
         info: "Kelas ini membahas dasar-dasar cloud computing di AWS: layanan komputasi, infrastruktur global, jaringan, dan keamanan. Saya juga mempelajari pengenalan AI, machine learning, dan generative AI yang disediakan AWS."
+    },
+    {
+        judul: "Mulai Pemrograman dengan Phyton",
+        penyelenggara: "Dicoding",
+        tahun: "2026",
+        gambar: "img/sertifikat-4.png",
+        info: "Kelas ditujukan bagi pemula yang ingin belajar dasar pemrograman Python dengan mengacu pada standar industri. Di akhir kelas, siswa mampu membuat program dengan Python menggunakan berbagai IDE yang telah dipelajari, seperti Visual Studio Code, Jupyter Notebook, dan Google Colaboratory."
+    },
+    {
+        judul: "Profesional Development Semester 1 (Kenali Diri)",
+        penyelenggara: "Diretorat Pengembangan Karir dan Alumni Primakara University",
+        tahun: "2026",
+        gambar: "img/sertifikat-5.png",
+        info: " ProDev (Professional Development) dan BizDev (Business Development / Technopreneur Track) adalah dua jalur pengembangan diri dan kesiapan karier bagi mahasiswa dalam kurikulum 6+1+1. Mahasiswa mulai memilih jalur fokusnya menjelang akhir Semester 4"
     }
 ];
 

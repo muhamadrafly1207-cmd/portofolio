@@ -38,7 +38,7 @@ const daftarSertifikat = [
         judul: "Business Development Semester 1",
         penyelenggara: "Diretorat Pengembangan Karir dan Alumni Primakara University",
         tahun: "2026",
-        gambar: "img/sertifikat-5.png",
+        gambar: "img/sertifikat-6.png",
         info: " ProDev (Professional Development) dan BizDev (Business Development / Technopreneur Track) adalah dua jalur pengembangan diri dan kesiapan karier bagi mahasiswa dalam kurikulum 6+1+1. Mahasiswa mulai memilih jalur fokusnya menjelang akhir Semester 4"
     }
 ];

@@ -40,6 +40,27 @@ const daftarSertifikat = [
         tahun: "2026",
         gambar: "img/sertifikat-6.png",
         info: " ProDev (Professional Development) dan BizDev (Business Development / Technopreneur Track) adalah dua jalur pengembangan diri dan kesiapan karier bagi mahasiswa dalam kurikulum 6+1+1. Mahasiswa mulai memilih jalur fokusnya menjelang akhir Semester 4"
+    },
+    {
+        judul: "Belajar Machine Learning untuk Pemula",
+        penyelenggara: "Dicoding",
+        tahun: "2026",
+        gambar: "img/sertifikat-7.png",
+        info: "Kelas ini dirancang untuk pemula yang ingin memulai karier di bidang Machine Learning dengan mengikuti standar kompetensi industri terkini. Setelahmenyelesaikan kelas ini, siswa memiliki kemampuan untuk mengembangkan proyek machine learning yang berfokus pada klasifikasi, regresi, dan clustering pada data tabular."
+    },
+    {
+        judul: "Beginner Class HTML, CSS, JS",
+        penyelenggara: "Primakara Developers dan Google Developer Group on Ccampus Primakara University",
+        tahun: "2026",
+        gambar: "img/sertifikat-8.png",
+        info: "Kelas pelatihan beginner dari Primakara University dan Google Developer Group",
+    },
+    {
+        judul: "Pelatihan Level Dasar & Pemula (Basic & Beginner)",
+        penyelenggara: "Dicoding & AWS AI Academy",
+        tahun: "2026",
+        gambar: "img/sertifikat-9.png",
+        info: "Telah berhasil menyelesaikan Pelatihan Level Dasar & Pemula (Basic & Beginner) dari program AWS AI Academy 2026",
     }
 ];
 
@@ -64,6 +85,7 @@ function tampilkan(i) {
     judul.textContent = item.judul;
     info.textContent = item.info;
     penampil.classList.add("buka");
+    penampil.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 
 daftarSertifikat.forEach((item, i) => {
